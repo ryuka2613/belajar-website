@@ -3,75 +3,77 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Profil Saya</title>
+    <title>Resto Enak - Lezat & Higienis</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;700&display=swap" rel="stylesheet">
     <style>
-        /* Ini adalah CSS untuk mempercantik tampilan */
-        body {
-            font-family: Arial, sans-serif;
-            line-height: 1.6;
-            margin: 0;
-            padding: 0;
-            background-color: #f4f4f4;
-            color: #333;
+        body { font-family: 'Poppins', sans-serif; margin: 0; background: #fffcf5; }
+        
+        /* Navigasi */
+        nav { display: flex; justify-content: space-between; padding: 20px 5%; background: white; position: sticky; top: 0; z-index: 100; box-shadow: 0 2px 5px rgba(0,0,0,0.05); }
+        .logo { font-weight: 700; font-size: 1.5rem; color: #e67e22; }
+
+        /* Banner Utama */
+        .hero { 
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1000&q=80');
+            background-size: cover; background-position: center;
+            height: 60vh; display: flex; align-items: center; justify-content: center; color: white; text-align: center;
         }
-        header {
-            background: #35424a;
-            color: #ffffff;
-            padding: 2rem;
-            text-align: center;
+
+        /* Bagian Menu */
+        .menu-container { padding: 50px 5%; text-align: center; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; margin-top: 30px; }
+        .card { background: white; padding: 15px; border-radius: 15px; box-shadow: 0 5px 15px rgba(0,0,0,0.1); }
+        .card img { width: 100%; border-radius: 10px; }
+        .card h3 { margin: 10px 0 5px; }
+        .price { color: #e67e22; font-weight: bold; font-size: 1.2rem; }
+
+        /* Tombol WhatsApp */
+        .btn-wa { 
+            background: #25d366; color: white; padding: 15px 30px; border-radius: 50px; 
+            text-decoration: none; font-weight: bold; display: inline-block; margin-top: 30px;
+            transition: 0.3s;
         }
-        .container {
-            width: 80%;
-            margin: 2rem auto;
-            overflow: hidden;
-            background: #fff;
-            padding: 20px;
-            border-radius: 8px;
-            box-shadow: 0 0 10px rgba(0,0,0,0.1);
-        }
-        h2 {
-            color: #35424a;
-            border-bottom: 2px solid #35424a;
-            padding-bottom: 5px;
-        }
-        .footer {
-            text-align: center;
-            padding: 20px;
-            font-size: 0.8rem;
-        }
+        .btn-wa:hover { transform: scale(1.05); background: #128c7e; }
     </style>
 </head>
 <body>
 
-    <header>
-        <h1>Halo, Saya [Nama Kamu]!</h1>
-        <p>Pelajar | Pengembang Web Pemula | Antusias Teknologi</p>
-    </header>
+<nav>
+    <div class="logo">RESTO ENAK</div>
+    <div>Menu | Lokasi | Kontak</div>
+</nav>
 
-    <div class="container">
-        <section id="tentang">
-            <h2>Tentang Saya</h2>
-            <p>Halo! Saya adalah seseorang yang sangat tertarik dengan dunia teknologi. Saat ini saya sedang belajar cara membangun website yang interaktif dan bermanfaat bagi orang banyak.</p>
-        </section>
+<section class="hero">
+    <div>
+        <h1>Kelezatan Autentik di Setiap Gigitan</h1>
+        <p>Buka Setiap Hari: 10.00 - 22.00 WIB</p>
+    </div>
+</section>
 
-        <section id="hobi">
-            <h2>Hobi & Minat</h2>
-            <ul>
-                <li>Coding & Belajar bahasa pemrograman baru</li>
-                <li>Membaca buku tentang desain</li>
-                <li>Bermain game strategi</li>
-            </ul>
-        </section>
-
-        <section id="kontak">
-            <h2>Kontak</h2>
-            <p>Kamu bisa menghubungi saya melalui email di: <strong>email@contoh.com</strong></p>
-        </section>
+<section class="menu-container">
+    <h2>Menu Spesial Kami</h2>
+    <div class="grid">
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=500&q=80" alt="Salad">
+            <h3>Salad Segar</h3>
+            <p class="price">Rp 35.000</p>
+        </div>
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1567620905732-2d1ec7bb7445?auto=format&fit=crop&w=500&q=80" alt="Pancake">
+            <h3>Pancake Madu</h3>
+            <p class="price">Rp 45.000</p>
+        </div>
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=500&q=80" alt="Pizza">
+            <h3>Pizza Italia</h3>
+            <p class="price">Rp 85.000</p>
+        </div>
     </div>
 
-    <div class="footer">
-        <p>&copy; 2026 Dibuat dengan semangat oleh [Nama Kamu]</p>
-    </div>
+    <a href="https://wa.me/628123456789?text=Halo%20saya%20ingin%20pesan%20makanan" class="btn-wa" target="_blank">
+        Pesan via WhatsApp Sekarang
+    </a>
+</section>
 
 </body>
 </html>
